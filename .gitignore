@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+checkpoints/
+data/
+hf/
+outputs/
+*.pt
+*.safetensors
+*.log
+vast/

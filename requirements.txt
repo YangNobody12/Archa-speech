@@ -1,0 +1,15 @@
+# install torch and torchaudio first, for your CUDA version: https://pytorch.org/get-started/locally/
+torch>=2.6
+torchaudio
+transformers>=5.0
+peft>=0.21
+bitsandbytes>=0.50
+accelerate>=1.0
+snac>=1.2
+soundfile
+numpy
+pythainlp   # Thai only
+# jieba     # Chinese only
+# fugashi[unidic-lite]   # Japanese only
+gradio
+faster-whisper   # ใช้วัดผลพูด (evaluation) เท่านั้น
